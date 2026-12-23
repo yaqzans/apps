@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shamvi's Apps</title><meta name="description" content="Free apps for Android and Windows, a plugin for Claude Code and a game port.">
+<meta property="og:title" content="Shamvi's Apps"><meta property="og:description" content="Free apps for Android and Windows, a plugin for Claude Code and a game port."><meta property="og:image" content="https://yaqzans.github.io/apps/img/cover.png">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@800&display=swap"><style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17.5px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink)}
+a{color:var(--link)}
+img,video,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+nav a{color:inherit;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600}
+.brand img{width:36px;height:36px}
+.links{display:flex;gap:26px;font-size:15.5px}
+h1{font-size:62px;line-height:1.05;letter-spacing:-1.6px;margin:0 0 20px;text-wrap:balance}
+h2{font-size:40px;line-height:1.14;letter-spacing:-.8px;margin:0 0 16px;text-wrap:balance}
+p{margin:0 0 14px}
+.lead{font-size:21px;line-height:1.5;margin:0 0 30px}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:600;padding:15px 27px;border-radius:10px;border:1px solid transparent}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor;font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.meta{font-size:15px;margin:16px 0 0;opacity:.8}
+.feat{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center;padding:96px 0 0}
+.feat.flip{grid-template-columns:1.2fr .8fr}
+.feat.flip .text{order:2}
+.text p,.sub{color:var(--sub);max-width:46ch}
+.sec{padding:96px 0 0}
+.win{margin:0;border-radius:11px;overflow:hidden;background:#1b1b1d;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 34px 80px rgba(10,14,30,.32)}
+.win .bar{display:flex;align-items:center;gap:9px;height:36px;padding:0 0 0 12px;background:#2b2b2e;color:#dcdce0;font-size:13px}
+.win .bar{white-space:nowrap}
+.win .bar img{width:17px;height:17px}
+.win .bar svg{margin-left:auto;width:132px;height:36px;flex:none}
+.win>img,.win video{display:block;width:100%;height:auto}
+.play{position:relative}
+.play button{position:absolute;right:12px;bottom:12px;border:0;border-radius:99px;padding:6px 13px;font:13px "Segoe UI",sans-serif;background:rgba(0,0,0,.62);color:#fff;cursor:pointer}
+.spec{width:100%;border-collapse:collapse;margin-top:22px}
+.spec th,.spec td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-top:1px solid var(--line)}
+.spec th{width:230px;font-weight:600}
+.spec td{color:var(--sub)}
+.cta{text-align:center;padding:120px 0 90px}
+.cta>img{width:100px;height:100px}
+.cta h2{margin:20px 0 10px}
+.cta p{color:var(--sub);margin-bottom:28px}
+.cta .btns{justify-content:center}
+.sib{color:var(--sub);margin-top:34px!important}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:15px;padding:28px 0 46px}
+@media (max-width:860px){
+  .wrap{padding:0 22px}
+  h1{font-size:42px;letter-spacing:-1px}
+  h2{font-size:30px}
+  .lead{font-size:19px}
+  .links a:not(:last-child){display:none}
+  .feat,.feat.flip{grid-template-columns:1fr;gap:32px;padding-top:72px}
+  .feat.flip .text{order:0}
+  .sec{padding-top:72px}
+  .spec th,.spec td{display:block;width:auto;padding-right:0}
+  .spec td{border:0;padding-top:0}
+  .spec th{padding-bottom:2px}
+  .cta{padding:84px 0 64px}
+}
+
+:root{--bg:#f1f1f4;--ink:#17171b;--sub:#62626c;--card:#fff;--pill:#ececf1;--pillink:#1a55c9;--link:#1a55c9;--line:#dadae0}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0c0f;--ink:#f3f3f6;--sub:#a0a0ab;--card:#1c1c21;--pill:#2f2f37;--pillink:#8ab4ff;--link:#8ab4ff;--line:#2c2c33}}
+.wrap{max-width:1240px}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:56px 0 6px}
+h1{font-size:64px;margin:0 0 6px}
+.hd p{color:var(--sub);font-size:20px;margin:0}
+.tabs{display:flex;gap:4px;background:var(--pill);border-radius:12px;padding:4px}
+.tabs button{border:0;background:none;color:var(--ink);font:600 15.5px "Segoe UI",system-ui,sans-serif;padding:9px 18px;border-radius:9px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+section{padding-top:46px}section[hidden]{display:none}
+h2{font-size:27px;letter-spacing:-.4px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+footer{display:flex;gap:26px;margin-top:80px}
+
+.card{display:block;background:var(--card);border-radius:24px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 40px rgba(0,0,0,.1);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(0,0,0,.1),0 26px 60px rgba(0,0,0,.18)}
+.card:focus-visible{border-radius:24px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.art{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;container-type:inline-size}
+.line{position:absolute;z-index:2;left:6%;top:8%;width:43%;font-size:5.4cqw;line-height:1.12;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+.art img{position:absolute;height:auto}
+.p1,.p2{width:29%;border-radius:20px}
+.p1{right:4%;top:24%}.p2{right:25%;top:12%;z-index:1}
+.hea .p1,.hea .p2{border:4px solid #0a2a21}
+.w{left:36%;top:33%;width:86%;border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.w.tall{left:52%;top:11%;width:52%}
+.ar{right:0;bottom:-9%;width:54%}
+.mel .art{background:radial-gradient(circle at 78% 60%,#4a2416,#100e0e 62%);color:#f5efe9}.mel .line{font-weight:300}
+.hea .line{width:38%}.hea .art{background:#0b6b50;color:#fff}
+.vie .art{background:linear-gradient(90deg,#0d1a2e 50%,#dbe7fa 50%);color:#fff}.vie .line{width:40%}.vie .w{left:30%;top:46%;width:80%}
+.con .art{background:#5b36e6;color:#fff}
+.liv .art{background:#2b3a34;color:#eaf5ec}
+.gla .art{background:#6b1512;color:#fff1d6}.gla .line{width:39%;font-size:5cqw;font-family:Cinzel,Georgia,serif;font-weight:800;letter-spacing:-.2px}
+.foot{display:flex;align-items:center;gap:15px;padding:17px 20px}
+.foot>img{width:56px;height:56px;flex:none}
+.nm{flex:1;min-width:0}.nm strong{display:block;font-size:19px;line-height:1.3}.nm span{color:var(--sub);font-size:15.5px;line-height:1.35;display:block}
+.open{background:var(--pill);color:var(--pillink);font-weight:700;font-size:15.5px;padding:7px 20px;border-radius:99px}
+@media (max-width:860px){.grid{grid-template-columns:1fr;gap:20px}.hd{padding-top:34px}h1{font-size:44px}.hd p{font-size:18px}.tabs{width:100%}.tabs button{flex:1;padding:9px 6px}.p1,.p2{border-radius:12px}section{padding-top:34px}.links a:not(:last-child){display:inline}.foot{padding:14px 15px;gap:12px}.foot>img{width:50px;height:50px}.open{padding:7px 16px}}
+</style></head><body><div class="wrap">
+<header class="hd"><div><h1>Shamvi's Apps</h1><p>All free. Pick one to see what it does.</p></div>
+<div class="tabs" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-t="All">All</button><button type="button" aria-pressed="false" data-t="Android">Android</button><button type="button" aria-pressed="false" data-t="Windows">Windows</button><button type="button" aria-pressed="false" data-t="Extras">Extras</button></div></header>
+<main><section data-shelf="Android"><h2>For your phone</h2><div class="grid"><a class="card mel" id="mel" href="https://yaqzans.github.io/melancholy-launcher/"><span class="art"><span class="line">A calm home screen for one thumb.</span><img class="p1" src="img/mel-rings.webp" alt=""><img class="p2" src="img/mel-home.webp" alt=""></span><span class="foot"><img src="img/icon-melancholy.svg" alt=""><span class="nm"><strong>Melancholy Launcher</strong><span>Android home screen</span></span><span class="open">Open</span></span></a><a class="card hea" id="hea" href="https://yaqzans.github.io/health-export/"><span class="art"><span class="line">Your health data, where any AI can read it.</span><img class="p1" src="img/health-trends.webp" alt=""><img class="p2" src="img/health-today-dark.webp" alt=""></span><span class="foot"><img src="img/icon-health.svg" alt=""><span class="nm"><strong>Health Export Sync</strong><span>Android app</span></span><span class="open">Open</span></span></a></div></section><section data-shelf="Windows"><h2>For your PC</h2><div class="grid"><a class="card vie" id="vie" href="https://yaqzans.github.io/markdown-viewer/"><span class="art"><span class="line">Read and edit .md files as finished pages.</span><img class="w" src="img/viewer.webp" alt=""></span><span class="foot"><img src="img/icon-viewer.svg" alt=""><span class="nm"><strong>Markdown Viewer</strong><span>Windows app</span></span><span class="open">Open</span></span></a><a class="card con" id="con" href="https://yaqzans.github.io/markdown-converter-app/"><span class="art"><span class="line">Turn PDF, Word and Excel files into Markdown.</span><img class="w tall" src="img/converter.webp" alt=""></span><span class="foot"><img src="img/icon-converter.svg" alt=""><span class="nm"><strong>Markdown Converter</strong><span>Windows app</span></span><span class="open">Open</span></span></a></div></section><section data-shelf="Extras"><h2>A plugin and a port</h2><div class="grid"><a class="card liv" id="liv" href="https://yaqzans.github.io/claude-code-live-file-explorer/"><span class="art"><span class="line">See every file Claude touches, as it happens.</span><img class="w tall" src="img/live.webp" alt=""></span><span class="foot"><img src="img/icon-live.svg" alt=""><span class="nm"><strong>Live File Explorer</strong><span>Plugin for Claude Code</span></span><span class="open">Open</span></span></a><a class="card gla" id="gla" href="https://yaqzans.github.io/gladiator-kricket-port/"><span class="art"><span class="line">A 2011 phone game, back in the arena.</span><img class="ar" src="img/gladiator.svg" alt=""></span><span class="foot"><img src="img/icon-gladiator.svg" alt=""><span class="nm"><strong>Gladiator Kricket</strong><span>Android port, bring your own game file</span></span><span class="open">Open</span></span></a></div></section></main>
+<footer><a href="https://github.com/yaqzans">GitHub</a><a href="https://yaqzans.github.io/">Projects and papers map</a></footer></div>
+<script>
+const tabs=document.querySelectorAll('[data-t]');
+tabs.forEach(b=>b.onclick=()=>{tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('[data-shelf]').forEach(s=>s.hidden=b.dataset.t!=='All'&&s.dataset.shelf!==b.dataset.t)});
+</script></body></html>
